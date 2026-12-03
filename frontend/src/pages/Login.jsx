@@ -152,7 +152,7 @@ export default function Login() {
       return;
     }
     if (key !== '2323') {
-      setModalError('Incorrect administrator passkey. Please enter "2323".');
+      setModalError('Incorrect administrator passkey.');
       return;
     }
     setModalError('');
